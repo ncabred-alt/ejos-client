@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Seguridad: la página solo carga sus propios archivos y pregunta a GitHub cuál es la última versión -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com https://docs.google.com; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com https://docs.google.com https://*.workers.dev; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>Ejos Client · El launcher de Minecraft de Ejos Studios</title>
   <meta name="description" content="Ejos Client es el launcher de Minecraft de Ejos Studios para sus eventos de la comunidad. Descarga gratis para Windows y solicita participar en los eventos.">
@@ -28,7 +28,7 @@
   }
   </script>
   <link rel="icon" type="image/png" href="icono.png">
-  <link rel="stylesheet" href="estilo.css?v=4">
+  <link rel="stylesheet" href="estilo.css?v=5">
 </head>
 <body>
   <div class="fondo" aria-hidden="true"></div>
@@ -101,7 +101,7 @@
     <p>Ejos Client es un proyecto de <b>Ejos Studios</b> para su comunidad. <b>No está afiliado con Mojang ni con Microsoft.</b> Minecraft es una marca de Mojang AB.</p>
   </footer>
 
-  <script src="descargar.js?v=4"></script>
-  <script src="participar.js?v=4"></script>
+  <script src="descargar.js?v=5"></script>
+  <script src="participar.js?v=5"></script>
 </body>
 </html>
