@@ -28,7 +28,7 @@
   }
   </script>
   <link rel="icon" type="image/png" href="icono.png">
-  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
   <div class="fondo" aria-hidden="true"></div>
@@ -82,11 +82,11 @@
       <h2>Participar...</h2>
       <p>¿Quieres jugar en los próximos eventos de <b>Ejos Studios</b>? Escríbenos y te avisaremos.</p>
       <form id="form-participar" class="caja" novalidate>
-        <label for="mensaje" class="caja-titulo">Escribe aquí <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6"/></svg></label>
-        <textarea id="mensaje" name="mensaje" maxlength="1000" rows="8" required
+        <label for="mensaje" class="caja-titulo">Escribe aquí <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6"/></svg></label>
+        <textarea id="mensaje" name="mensaje" maxlength="1000" rows="5" required
           placeholder="Tu nombre de Minecraft, cómo contactarte (por ejemplo tu Discord) y en qué evento quieres participar."></textarea>
         <!-- Trampa para robots: las personas no ven este campo -->
-        <input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
         <div class="caja-pie">
           <span id="contador" class="contador">0 / 1000</span>
           <button type="submit" id="enviar" class="boton">Enviar</button>
@@ -101,7 +101,7 @@
     <p>Ejos Client es un proyecto de <b>Ejos Studios</b> para su comunidad. <b>No está afiliado con Mojang ni con Microsoft.</b> Minecraft es una marca de Mojang AB.</p>
   </footer>
 
-  <script src="descargar.js"></script>
-  <script src="participar.js"></script>
+  <script src="descargar.js?v=4"></script>
+  <script src="participar.js?v=4"></script>
 </body>
 </html>
