@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Seguridad: la página solo carga sus propios archivos y pregunta a GitHub cuál es la última versión -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Ejos Client · Descargar</title>
+  <meta name="description" content="Ejos Client: launcher de Minecraft para los eventos de la comunidad. Descarga gratuita para Windows.">
+  <link rel="icon" type="image/png" href="icono.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="fondo" aria-hidden="true"></div>
+
+  <header class="barra">
+    <div class="marca"><img src="icono.png" alt="" width="32" height="32"><span>Ejos Client</span></div>
+    <a class="enlace" id="enlace-versiones" href="https://github.com/ncabred-alt/ejos-client/releases">Todas las versiones</a>
+  </header>
+
+  <main>
+    <section class="portada">
+      <img class="logo" src="icono.png" alt="Icono de Ejos Client" width="128" height="128">
+      <h1>Ejos Client</h1>
+      <p class="lema">El launcher de Minecraft para los eventos de la comunidad.</p>
+
+      <a id="descargar" class="boton" href="https://github.com/ncabred-alt/ejos-client/releases/latest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+        <span>Descargar para Windows</span>
+      </a>
+      <p id="info" class="info">Buscando la última versión...</p>
+    </section>
+
+    <section class="tarjetas">
+      <article>
+        <h2>Entra con tu cuenta</h2>
+        <p>Inicias sesión con tu cuenta de Microsoft, la misma de Minecraft. El launcher no guarda tu contraseña.</p>
+      </article>
+      <article>
+        <h2>Mods automáticos</h2>
+        <p>Cada evento trae su versión de Minecraft, su loader (Fabric, Forge o NeoForge) y sus mods. Se descargan y se comprueban solos.</p>
+      </article>
+      <article>
+        <h2>Siempre al día</h2>
+        <p>Cuando sale una versión nueva del launcher, se descarga sola y se instala al cerrarlo.</p>
+      </article>
+    </section>
+
+    <section class="pasos">
+      <h2>Cómo instalarlo</h2>
+      <ol>
+        <li><b>Descarga</b> el instalador con el botón de arriba.</li>
+        <li><b>Ábrelo.</b> Si Windows muestra <i>"Windows protegió tu PC"</i>, pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Sale porque el launcher es nuevo y no tiene firma de pago; no es un virus.</li>
+        <li><b>Sigue los pasos</b> del instalador. Se crea un acceso directo en tu escritorio.</li>
+        <li><b>Abre Ejos Client</b> e inicia sesión con tu cuenta de Microsoft.</li>
+      </ol>
+      <p class="requisitos"><b>Necesitas:</b> Windows 10 u 11 de 64 bits y una cuenta de Minecraft: Java Edition comprada.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ejos Client es un proyecto de la comunidad. <b>No está afiliado con Mojang ni con Microsoft.</b> Minecraft es una marca de Mojang AB.</p>
+  </footer>
+
+  <script src="descargar.js"></script>
+</body>
+</html>
