@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Seguridad: la página solo carga sus propios archivos y pregunta a GitHub cuál es la última versión -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com; frame-src https://docs.google.com; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.github.com https://docs.google.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>Ejos Client · El launcher de Minecraft de Ejos Studios</title>
   <meta name="description" content="Ejos Client es el launcher de Minecraft de Ejos Studios para sus eventos de la comunidad. Descarga gratis para Windows y solicita participar en los eventos.">
@@ -36,7 +36,6 @@
   <header class="barra">
     <div class="marca"><img src="icono.png" alt="" width="32" height="32"><span>Ejos Studios</span></div>
     <nav class="menu-web"><a class="enlace" href="#participar">Participar</a>
-    <a class="enlace" href="#comentarios">Comentarios</a>
     <a class="enlace" id="enlace-versiones" href="https://github.com/ncabred-alt/ejos-client/releases">Todas las versiones</a></nav>
   </header>
 
@@ -79,27 +78,22 @@
       </ol>
       <p class="requisitos"><b>Necesitas:</b> Windows 10 u 11 de 64 bits y una cuenta de Minecraft: Java Edition comprada.</p>
     </section>
-    <section class="participa" id="participar" data-formulario="solicitud">
-      <h2>Participa en los eventos</h2>
-      <p>¿Quieres jugar en los próximos eventos de <b>Ejos Studios</b>? Envía tu solicitud y te avisaremos cuando haya sitio.</p>
-      <ul>
-        <li>Necesitas <b>Minecraft: Java Edition</b> y el launcher Ejos Client.</li>
-        <li>Solo te pedimos tu nombre de Minecraft y cómo contactarte.</li>
-        <li><b>Nunca</b> te pediremos contraseñas ni códigos. Si alguien lo hace, no es de Ejos Studios.</li>
-      </ul>
-      <button type="button" class="boton abrir">Solicitar participar</button>
-      <p class="info"></p>
-      <div class="marco" hidden></div>
-    </section>
-
-    <section class="participa comentarios" id="comentarios" data-formulario="comentarios">
-      <h2>Comentarios</h2>
-      <p>¿Una idea, un problema o algo que quieras contarnos? Escríbelo aquí. <b>Solo lo lee el equipo de Ejos Studios</b>, no se publica.</p>
-      <ul>
-        <li>Para enviarlo tienes que entrar con tu <b>cuenta de Google</b>: así sabemos quién lo escribe.</li>
-      </ul>
-      <p class="info"></p>
-      <div class="marco" hidden></div>
+    <section class="participa" id="participar">
+      <h2>Participar...</h2>
+      <p>¿Quieres jugar en los próximos eventos de <b>Ejos Studios</b>? Escríbenos y te avisaremos.</p>
+      <form id="form-participar" class="caja" novalidate>
+        <label for="mensaje" class="caja-titulo">Escribe aquí <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6"/></svg></label>
+        <textarea id="mensaje" name="mensaje" maxlength="1000" rows="8" required
+          placeholder="Tu nombre de Minecraft, cómo contactarte (por ejemplo tu Discord) y en qué evento quieres participar."></textarea>
+        <!-- Trampa para robots: las personas no ven este campo -->
+        <input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="caja-pie">
+          <span id="contador" class="contador">0 / 1000</span>
+          <button type="submit" id="enviar" class="boton">Enviar</button>
+        </div>
+      </form>
+      <p id="participar-info" class="info" role="status"></p>
+      <p class="nota">Solo lo lee el equipo de Ejos Studios. <b>Nunca</b> escribas contraseñas ni códigos.</p>
     </section>
   </main>
 
@@ -108,6 +102,6 @@
   </footer>
 
   <script src="descargar.js"></script>
-  <script src="formularios.js"></script>
+  <script src="participar.js"></script>
 </body>
 </html>
