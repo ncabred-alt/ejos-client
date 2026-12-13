@@ -109,14 +109,14 @@ h1 { font-size: clamp(40px, 7vw, 68px); line-height: 1.05; margin-top: 22px; let
 .participa b { color: var(--text); }
 button.boton { border: 0; font-family: inherit; cursor: pointer; }
 /* Recuadro "Escribe aquí" */
-.caja { margin: 24px auto 0; max-width: 720px; text-align: left; border: 2px solid #3a3a48; border-radius: 10px; background: var(--bg); overflow: hidden; transition: border-color .15s ease; }
+.caja { margin: 20px auto 0; max-width: 560px; text-align: left; border: 2px solid #3a3a48; border-radius: 10px; background: var(--bg); overflow: hidden; transition: border-color .15s ease; }
 .caja:focus-within { border-color: var(--accent); }
-.caja-titulo { display: block; padding: 12px 18px; font-weight: 700; font-size: 18px; background: var(--panel-2); border-bottom: 2px solid #3a3a48; }
-.caja-titulo svg { width: 20px; height: 20px; vertical-align: -4px; margin-left: 4px; fill: none; stroke: var(--accent-2); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.caja textarea { display: block; width: 100%; min-height: 220px; padding: 16px 18px; resize: vertical; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; font-size: 16px; line-height: 1.5; }
+.caja-titulo { display: block; padding: 9px 14px; font-weight: 700; font-size: 16px; background: var(--panel-2); border-bottom: 2px solid #3a3a48; }
+.caja-titulo svg { width: 18px; height: 18px; vertical-align: -4px; margin-left: 4px; fill: none; stroke: var(--accent-2); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.caja textarea { display: block; width: 100%; min-height: 120px; padding: 12px 14px; resize: vertical; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; font-size: 15px; line-height: 1.5; }
 .caja textarea::placeholder { color: #5d5b73; }
-.caja-pie { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px 12px 18px; border-top: 1px solid var(--line); }
-.caja-pie .boton { margin-top: 0; padding: 12px 34px; font-size: 17px; }
+.caja-pie { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px 8px 14px; border-top: 1px solid var(--line); }
+.caja-pie .boton { margin-top: 0; padding: 9px 26px; font-size: 15px; }
 button.boton:disabled { background: var(--panel-2); color: var(--muted); box-shadow: none; transform: none; cursor: default; }
 .contador { color: var(--muted); font-size: 13px; }
 .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
