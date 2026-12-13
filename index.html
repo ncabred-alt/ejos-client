@@ -36,6 +36,7 @@
   <header class="barra">
     <div class="marca"><img src="icono.png" alt="" width="32" height="32"><span>Ejos Studios</span></div>
     <nav class="menu-web"><a class="enlace" href="#participar">Participar</a>
+    <a class="enlace" href="#comentarios">Comentarios</a>
     <a class="enlace" id="enlace-versiones" href="https://github.com/ncabred-alt/ejos-client/releases">Todas las versiones</a></nav>
   </header>
 
@@ -78,7 +79,7 @@
       </ol>
       <p class="requisitos"><b>Necesitas:</b> Windows 10 u 11 de 64 bits y una cuenta de Minecraft: Java Edition comprada.</p>
     </section>
-    <section class="participa" id="participar">
+    <section class="participa" id="participar" data-formulario="solicitud">
       <h2>Participa en los eventos</h2>
       <p>¿Quieres jugar en los próximos eventos de <b>Ejos Studios</b>? Envía tu solicitud y te avisaremos cuando haya sitio.</p>
       <ul>
@@ -86,9 +87,19 @@
         <li>Solo te pedimos tu nombre de Minecraft y cómo contactarte.</li>
         <li><b>Nunca</b> te pediremos contraseñas ni códigos. Si alguien lo hace, no es de Ejos Studios.</li>
       </ul>
-      <button type="button" id="abrir-solicitud" class="boton">Solicitar participar</button>
-      <p id="solicitud-info" class="info"></p>
-      <div id="solicitud-marco" class="marco" hidden></div>
+      <button type="button" class="boton abrir">Solicitar participar</button>
+      <p class="info"></p>
+      <div class="marco" hidden></div>
+    </section>
+
+    <section class="participa comentarios" id="comentarios" data-formulario="comentarios">
+      <h2>Comentarios</h2>
+      <p>¿Una idea, un problema o algo que quieras contarnos? Escríbelo aquí. <b>Solo lo lee el equipo de Ejos Studios</b>, no se publica.</p>
+      <ul>
+        <li>Para enviarlo tienes que entrar con tu <b>cuenta de Google</b>: así sabemos quién lo escribe.</li>
+      </ul>
+      <p class="info"></p>
+      <div class="marco" hidden></div>
     </section>
   </main>
 
@@ -97,6 +108,6 @@
   </footer>
 
   <script src="descargar.js"></script>
-  <script src="solicitudes.js"></script>
+  <script src="formularios.js"></script>
 </body>
 </html>
