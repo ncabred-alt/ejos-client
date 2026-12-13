@@ -4,7 +4,7 @@
 // Con uno de los dos basta para que funcione.
 const FORMULARIO = '';   // https://docs.google.com/forms/d/e/.../viewform
 const PREGUNTA = '';     // entry.123456789
-const SERVIDOR = '';     // https://ejos-client.TU-NOMBRE.workers.dev (lo pone solo "pnpm configurar")
+const SERVIDOR = 'https://ejos-client.ejosstudios.workers.dev';     // https://ejos-client.TU-NOMBRE.workers.dev (lo pone solo "pnpm configurar")
 
 (() => {
   const form = document.getElementById('form-participar');
@@ -64,7 +64,7 @@ const SERVIDOR = '';     // https://ejos-client.TU-NOMBRE.workers.dev (lo pone s
       actualizar();
       aviso('¡Enviado! Te contestaremos pronto.', 'ok');
     } else {
-      aviso('No se pudo enviar. Revisa tu conexión a internet y vuelve a intentarlo.', 'error');
+      aviso('No se pudo enviar. Revisa tu internet. Si ahora hay partido de fútbol, algunas compañías bloquean webs hasta que acaba: inténtalo después.', 'error');
       actualizar();
     }
   });
